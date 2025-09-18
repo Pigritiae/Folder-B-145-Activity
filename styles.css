@@ -1,0 +1,296 @@
+body {
+    background: #f5f6fa;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.ml-header {
+    background: #ffe600;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.ml-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 60px;
+    padding: 0 40px;
+    background: #ffe600;
+}
+
+.logo {
+    width: 160px;
+    height: auto;
+    margin-right: 32px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.search-bar input {
+    width: 600px;
+    height: 35px;
+    padding: 5px;
+    border: 1px solid #fff;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-bar button {
+    height: 47px;
+    width: 40px;
+    border: none;
+    background: #fff;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.ml-header-bottom {
+    display: flex;
+    align-items: center;
+    height: 60px;
+    background: #ffe600;
+    border-top: 1px solid #eee;
+    padding: 0 40px;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nav-menu-list {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    margin: 0;
+    margin-left: 190px;
+    padding: 0;
+    font-size: 15px;
+}
+
+.nav-menu-item a {
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-menu-list-right {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+}
+
+.ml-banner {
+    height: 280px;
+    background: linear-gradient(90deg, #fbeed7 60%, #fff 100%);
+    margin-bottom: 32px;
+    border-radius: 0 0 24px 24px;
+}
+
+.ml-content-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Ensures all boxes are equal height */
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.ml-box {
+    background: #fff;
+    width: 220px; /* Slightly wider for more space */
+    height: 320px; /* Fixed height for all boxes */
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 12px;
+    box-sizing: border-box;
+}
+
+.ml-box h1 {
+    text-align: center;
+    font-size: 18px;
+    margin: 10px 0 8px 0;
+    font-weight: 600;
+}
+
+.ml-box p {
+    text-align: center;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.ml-box .offer-image {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.ml-box .p-offer-link {
+    background-color: #e1ebfa;
+    color: #3e89fa;
+    width: 100%;
+    text-align: center;
+    border-radius: 4px;
+    margin-top: auto; /* Push link to bottom */
+    padding: 6px 0;
+    font-size: 15px;
+    text-decoration: none;
+    display: block;
+}
+
+.ml-offers {
+    display: flex;
+    flex-direction: column (repeat);
+    margin-left: 300px;
+    align-items: center;
+    gap: 24px;
+}
+
+.ml-offer-day {
+    background: #fff;
+    width: 400px;
+    min-height: 220px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 24px 16px;
+    margin-bottom: 24px;
+}
+.ml-offer-day .old-price {
+    color: #888;
+    font-size: 13px;
+    margin: 2px 0;
+}
+
+.ml-offer-day .new-price {
+    color: #222;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 2px 0;
+}
+
+.ml-offer-day .discount {
+    color: #3e89fa;
+    font-size: 13px;
+    margin: 2px 0;
+}
+
+.ml-offer-day .installments {
+    color: #009900;
+    font-size: 12px;
+    margin: 2px 0;
+}
+
+.ml-offer-day .shipping {
+    color: #222;
+    font-size: 12px;
+    margin: 2px 0;
+}
+.offer-day-image {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.offer-day-info {
+    text-align: center;
+}
+
+.offer-day-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0 4px 0;
+}
+
+.offer-day-desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+.ml-offer-day img {
+    height: 200px;
+    width: 200px;
+}
+
+.ml-offer-list {
+    background: #fff;
+    width: 900px;
+    min-height: 380px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    padding: 24px 0;
+    gap: 16px;
+}
+
+.offer-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 12px 8px;
+    box-sizing: border-box;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.offer-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.offer-info {
+    text-align: center;
+}
+
+.offer-info h2 {
+    font-size: 19px;
+    margin: 4px 0 2px 0;
+    font-weight: 600;
+}
+
+.offer-info .old-price {
+    color: #888;
+    font-size: 17px;
+    margin: 2px 0;
+}
+
+.offer-info .new-price {
+    color: #222;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 2px 0;
+}
+
+.offer-info .discount {
+    color: #3e89fa;
+    font-size: 17px;
+    margin: 2px 0;
+}
+
+.offer-info .installments {
+    color: #009900;
+    font-size: 12px;
+    margin: 2px 0;
+}
